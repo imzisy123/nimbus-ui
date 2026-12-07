@@ -1,0 +1,69 @@
+/*
+ * Design tokens. Components read only these variables, so a theme is a
+ * new set of values, not new component CSS.
+ */
+:root {
+  --n-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --n-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --n-radius-sm: 6px;
+  --n-radius-md: 10px;
+  --n-radius-pill: 999px;
+
+  --n-space-1: 4px;
+  --n-space-2: 8px;
+  --n-space-3: 12px;
+  --n-space-4: 16px;
+  --n-space-6: 24px;
+  --n-space-8: 32px;
+
+  --n-color-bg: #f7f8fa;
+  --n-color-surface: #ffffff;
+  --n-color-border: #dfe3ea;
+  --n-color-text: #17202e;
+  --n-color-text-muted: #5b6678;
+
+  --n-color-primary: #2f5bea;
+  --n-color-primary-hover: #2448c4;
+  --n-color-primary-text: #ffffff;
+  --n-color-focus: #2f5bea66;
+
+  --n-color-info-bg: #e8f0fe;
+  --n-color-info-fg: #1f4fbf;
+  --n-color-success-bg: #e3f6ec;
+  --n-color-success-fg: #137a46;
+  --n-color-warning-bg: #fff4dc;
+  --n-color-warning-fg: #8a5a00;
+  --n-color-danger-bg: #fde8e8;
+  --n-color-danger-fg: #b42323;
+  --n-color-neutral-bg: #eef0f4;
+  --n-color-neutral-fg: #3f4a5c;
+
+  --n-shadow-sm: 0 1px 2px rgb(16 24 40 / 6%), 0 1px 3px rgb(16 24 40 / 8%);
+}
+
+[data-theme='dark'] {
+  --n-color-bg: #0e1420;
+  --n-color-surface: #161e2d;
+  --n-color-border: #2a3447;
+  --n-color-text: #e7ecf4;
+  --n-color-text-muted: #9aa6ba;
+
+  --n-color-primary: #6f8fff;
+  --n-color-primary-hover: #8aa3ff;
+  --n-color-primary-text: #0b1020;
+  --n-color-focus: #6f8fff66;
+
+  --n-color-info-bg: #1b2a4a;
+  --n-color-info-fg: #9db8ff;
+  --n-color-success-bg: #12352a;
+  --n-color-success-fg: #6fdca6;
+  --n-color-warning-bg: #3a2c10;
+  --n-color-warning-fg: #f5c26b;
+  --n-color-danger-bg: #3d1a1d;
+  --n-color-danger-fg: #ff9b9b;
+  --n-color-neutral-bg: #232c3d;
+  --n-color-neutral-fg: #c3cbd8;
+
+  --n-shadow-sm: 0 1px 2px rgb(0 0 0 / 40%);
+}
